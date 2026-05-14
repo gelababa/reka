@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17685f">
+    <title>Samkjøring</title>
+    <link rel="manifest" href="./manifest.json">
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <h1>Samkjøring</h1>
+        <p class="app-subtitle">Registrer enkeltturer og hold oversikt over uoppgjort beløp.</p>
+      </header>
+
+      <section class="summary" aria-labelledby="summary-title">
+        <div>
+          <h2 id="summary-title">Uoppgjort</h2>
+          <p id="summary-count" class="summary-count">0 turer</p>
+        </div>
+        <p id="summary-amount" class="summary-amount">0 kr</p>
+      </section>
+
+      <section class="primary-actions" aria-label="Registrer tur">
+        <button id="add-to-work" class="primary-button" type="button">+ Til jobb</button>
+        <button id="add-from-work" class="primary-button secondary" type="button">+ Fra jobb</button>
+      </section>
+
+      <section class="utility-actions" aria-label="Handlinger">
+        <button id="undo-last" type="button">Angre siste</button>
+        <button id="settle-unsettled" type="button">Marker uoppgjort som oppgjort</button>
+        <button id="copy-settlement-text" type="button">Kopier oppgjørstekst</button>
+        <button id="toggle-settings" type="button" aria-expanded="false">Innstillinger</button>
+      </section>
+
+      <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+
+      <section id="manual-copy-section" class="manual-copy hidden" aria-labelledby="manual-copy-title">
+        <h2 id="manual-copy-title">Kopier manuelt</h2>
+        <textarea id="manual-copy-text" rows="4" readonly></textarea>
+      </section>
+
+      <section class="trip-section" aria-labelledby="trip-list-title">
+        <h2 id="trip-list-title">Siste uoppgjorte turer</h2>
+        <ul id="trip-list" class="item-list"></ul>
+      </section>
+
+      <section id="settings-panel" class="settings-panel hidden" aria-labelledby="settings-title">
+        <h2 id="settings-title">Innstillinger</h2>
+        <label class="field">
+          <span>Pris per enkelttur</span>
+          <input id="price-per-trip" type="number" min="0" step="1" inputmode="numeric">
+        </label>
+        <div class="settings-actions">
+          <button id="save-settings" type="button">Lagre</button>
+          <button id="export-data" type="button">Eksporter data som JSON</button>
+          <label class="file-button" for="import-data">Importer data fra JSON</label>
+          <input id="import-data" class="visually-hidden" type="file" accept="application/json,.json">
+          <button id="reset-data" class="danger" type="button">Nullstill all data</button>
+        </div>
+        <textarea id="export-output" class="hidden" rows="8" readonly></textarea>
+      </section>
+
+      <section class="settlement-section" aria-labelledby="settlement-list-title">
+        <h2 id="settlement-list-title">Siste oppgjør</h2>
+        <ul id="settlement-list" class="item-list"></ul>
+      </section>
+    </main>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

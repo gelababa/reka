@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Samkjøring ikon</title>
+  <rect width="512" height="512" rx="96" fill="#17685f"/>
+  <path d="M130 284c8-43 22-78 42-105 14-19 35-29 61-29h46c26 0 47 10 61 29 20 27 34 62 42 105l21 8c14 5 23 19 23 34v62c0 12-10 22-22 22h-25c-10 0-19-7-21-17l-5-22H159l-5 22c-2 10-11 17-21 17h-25c-12 0-22-10-22-22v-62c0-15 9-29 23-34l21-8Z" fill="#fffefa"/>
+  <path d="M179 276h154c-7-31-17-57-31-76-6-8-15-12-27-12h-38c-12 0-21 4-27 12-14 19-24 45-31 76Z" fill="#9fd8cf"/>
+  <circle cx="164" cy="337" r="28" fill="#17211f"/>
+  <circle cx="348" cy="337" r="28" fill="#17211f"/>
+  <path d="M162 118h188" stroke="#fffefa" stroke-width="26" stroke-linecap="round"/>
+  <path d="M256 74v88" stroke="#fffefa" stroke-width="26" stroke-linecap="round"/>
+</svg>
